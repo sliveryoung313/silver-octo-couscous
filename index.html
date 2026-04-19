@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>四季西语学堂 | 春天 vs 秋天 · 拉美中文学习平台</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #fef7e9 0%, #f2ebd6 100%);
+            font-family: 'Segoe UI', 'Inter', 'Poppins', system-ui, -apple-system, sans-serif;
+            padding: 2rem 1.5rem;
+            color: #2d3e2b;
+        }
+
+        .portal {
+            max-width: 1300px;
+            margin: 0 auto;
+            background: rgba(255, 252, 240, 0.96);
+            border-radius: 2.5rem;
+            box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.25);
+            overflow: hidden;
+        }
+
+        .hero {
+            background: #dde8c0;
+            background-image: radial-gradient(circle at 20% 40%, rgba(245, 215, 140, 0.4) 2%, transparent 2.5%);
+            background-size: 30px 30px;
+            padding: 2rem 2rem 1.5rem;
+            text-align: center;
+            border-bottom: 6px solid #f0bc6e;
+        }
+
+        .hero h1 {
+            font-size: 2.6rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #2b6e3c, #c57f1e);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -0.5px;
+        }
+
+        .hero .sub {
+            font-size: 1.2rem;
+            color: #4a6b3c;
+            font-weight: 500;
+            margin-top: 0.3rem;
+        }
+
+        .pregunta {
+            background: #fff3e0;
+            display: inline-block;
+            padding: 0.4rem 1.5rem;
+            border-radius: 60px;
+            font-weight: 700;
+            margin-top: 0.8rem;
+            font-size: 1.35rem;
+            color: #b45f1b;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+        }
+
+        .two-columns {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            padding: 2rem 2rem 1rem;
+        }
+
+        .video-box {
+            flex: 1.2;
+            min-width: 280px;
+            background: #fef3e4;
+            border-radius: 2rem;
+            box-shadow: 0 12px 20px -8px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%;
+            background: #1f2a1b;
+        }
+
+        .video-wrapper video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            background: #000;
+        }
+
+        .video-caption {
+            background: #fae6cd;
+            padding: 0.7rem;
+            text-align: center;
+            font-weight: 500;
+            color: #7c501a;
+            font-size: 0.85rem;
+        }
+
+        .texto-box {
+            flex: 1;
+            background: #fffff5;
+            border-radius: 2rem;
+            padding: 1.5rem 1.8rem;
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.05);
+            border: 1px solid #ffe2bc;
+        }
+
+        .dialog-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #3f6b3a;
+            border-left: 6px solid #e9b35f;
+            padding-left: 1rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .dialog-line {
+            margin-bottom: 0.85rem;
+            display: flex;
+            flex-wrap: wrap;
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        .speaker {
+            font-weight: 700;
+            color: #c57f1e;
+            min-width: 80px;
+        }
+
+        .msg {
+            flex: 1;
+            color: #2e3d2a;
+        }
+
+        hr {
+            margin: 1rem 0;
+            border-color: #f0deca;
+        }
+
+        .modulos {
+            padding: 1rem 2rem 2.5rem;
+        }
+
+        .modulos h2 {
+            font-size: 1.8rem;
+            color: #3f6b3a;
+            margin-bottom: 0.2rem;
+        }
+
+        .modulos p {
+            color: #8b6946;
+            margin-bottom: 1.5rem;
+        }
+
+        .grid-modulos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 1.8rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 1.8rem;
+            padding: 1.4rem 1rem 1.6rem;
+            transition: all 0.25s ease;
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.05);
+            border: 1px solid #f3e2ca;
+            text-align: center;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            background: #fffcf5;
+            border-color: #e9b35f;
+            box-shadow: 0 20px 28px -12px rgba(100, 70, 20, 0.2);
+        }
+
+        .card-icon {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .card-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2c6e3c;
+            margin-bottom: 0.3rem;
+        }
+
+        .card-desc {
+            font-size: 0.85rem;
+            color: #8b6946;
+            margin-bottom: 1rem;
+        }
+
+        .link-btn {
+            background: #f2d8b0;
+            padding: 0.6rem 1.2rem;
+            border-radius: 2rem;
+            font-weight: 600;
+            color: #5b3a17;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            text-decoration: none;
+            transition: 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .link-btn:hover {
+            background: #e9b35f;
+            color: white;
+            transform: scale(1.02);
+        }
+
+        .double-buttons {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 8px;
+        }
+
+        .ex-link {
+            background: #e7ca9c;
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            font-weight: 600;
+            color: #4f3516;
+            font-size: 0.85rem;
+            text-decoration: none;
+            transition: 0.2s;
+            display: inline-block;
+        }
+
+        .ex-link:hover {
+            background: #d6b06e;
+            color: white;
+            transform: scale(1.02);
+        }
+
+        .footer {
+            background: #e6d9c4;
+            padding: 1rem;
+            text-align: center;
+            font-size: 0.75rem;
+            color: #6a4e2a;
+            border-top: 1px solid #dcccaa;
+        }
+
+        @media (max-width: 780px) {
+            body {
+                padding: 1rem;
+            }
+            .two-columns {
+                padding: 1rem;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .dialog-line {
+                font-size: 0.92rem;
+            }
+        }
+
+        .path-tip {
+            text-align: center;
+            font-size: 0.7rem;
+            margin-top: 1rem;
+            color: #b48b54;
+            background: #fff5e8;
+            display: inline-block;
+            width: auto;
+            padding: 0.2rem 1rem;
+            border-radius: 30px;
+        }
+
+        .video-error-note {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            right: 10px;
+            background-color: rgba(0,0,0,0.75);
+            color: #ffaa66;
+            padding: 8px;
+            border-radius: 8px;
+            font-size: 12px;
+            text-align: center;
+            z-index: 10;
+            backdrop-filter: blur(4px);
+        }
+    </style>
+</head>
+<body>
+<div class="portal">
+    <div class="hero">
+        <h1>🍃 Aprendiendo Español · 西语学堂</h1>
+        <div class="sub">🌎 面向拉丁美洲的中文学习平台 | 对话·文化·季节之美</div>
+        <div class="pregunta">🌸 ¿Primavera u Otoño? 你喜欢春天还是秋天？ 🍂</div>
+    </div>
+
+    <!-- 视频 + 课文 -->
+    <div class="two-columns">
+        <div class="video-box">
+            <div class="video-wrapper" id="videoWrapper">
+                <video id="lessonVideo" controls preload="metadata" poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25'%3E%3Crect width='100%25' height='100%25' fill='%233d5a3a'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%23f0bc6e' font-size='16'%3E🎬 课文视频%3C/text%3E%3C/svg%3E">
+                    <source src="../dialogos_seasons.mp4" type="video/mp4">
+                    <source src="./dialogos_seasons.mp4" type="video/mp4">
+                    您的浏览器不支持视频标签，请升级浏览器或查看下方课文内容学习。
+                </video>
+            </div>
+            <div class="video-caption">
+                🎬 课文情景视频：马特奥与索菲亚的课堂讨论 · 季节之选
+            </div>
+        </div>
+
+        <div class="texto-box">
+            <div class="dialog-title">📖 课文 · Diálogo en el aula</div>
+            <div class="dialog-line"><span class="speaker">👧 索菲亚：</span><span class="msg">马特奥，你喜欢春天还是秋天？</span></div>
+            <div class="dialog-line"><span class="speaker">🧒 马特奥：</span><span class="msg">我喜欢秋天。秋天比夏天凉快，还能去看银杏叶，金黄色的，特别漂亮。</span></div>
+            <div class="dialog-line"><span class="speaker">👧 索菲亚：</span><span class="msg">是吗？可是我觉得春天比秋天更漂亮，很适合和朋友一起喝茶、赏花。</span></div>
+            <div class="dialog-line"><span class="speaker">🧒 马特奥：</span><span class="msg">你说得对，不过我家旁边有个公园，春天人太多，太吵闹了，我更喜欢秋天，因为秋天比春天安静。</span></div>
+            <div class="dialog-line"><span class="speaker">👧 索菲亚：</span><span class="msg">那冬天呢？你喜欢冬天吗？</span></div>
+            <div class="dialog-line"><span class="speaker">🧒 马特奥：</span><span class="msg">冬天太冷了，但是可以吃火锅，大家一起吃很暖和，我喜欢吃火锅！</span></div>
+            <div class="dialog-line"><span class="speaker">👧 索菲亚：</span><span class="msg">我最喜欢夏天！虽然夏天比其他季节更热，但是能游泳、吃西瓜，晚上还有夜市，特别热闹。</span></div>
+            <div class="dialog-line"><span class="speaker">🧒 马特奥：</span><span class="msg">哈哈哈，每个季节都有自己的好处，不过我还是最喜欢秋天。</span></div>
+            <div class="dialog-line"><span class="speaker">👧 索菲亚：</span><span class="msg">是，每个季节都很有意思！</span></div>
+            <hr>
+            <div style="font-size:0.75rem; color:#b87c3a; text-align:right;">✨ 马特奥 & 索菲亚 · 课堂对话</div>
+        </div>
+    </div>
+
+    <!-- 四大学习模块：全部使用相对路径 -->
+    <div class="modulos">
+        <h2>📚 学习板块 · Explora y aprende</h2>
+        <p>👇 点击下方按钮，直接跳转到对应的学习页面</p>
+        <div class="grid-modulos" id="modulosGrid"></div>
+        
+        <div style="display: flex; justify-content: center; margin-top: 1rem;">
+            <div class="path-tip">
+                📁 所有链接均为相对路径
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        🌟 拉丁美洲中文学习平台 · 对话中感受四季之美 | 马特奥 & 索菲亚陪你学中文 🧡
+    </div>
+</div>
+
+<script>
+    // ======================= 相对路径配置 =======================
+    // 假设门户文件位于：E:\现代教育技术\你喜欢春天还是秋天\index.html
+    // 所有路径均基于此位置进行相对定位
+    const ROUTES = {
+        // 生字词: 上级目录的“拉丁美洲网页”文件夹
+        shengzici: "../拉丁美洲网页/生字词.html",
+        // 语法点讲解视频: 上级目录
+        yufadian: "../语法点讲解视频.html",
+        // 文化点: 上级目录的“文化点”文件夹，文件名为“文化点.html”
+        wenhuadian: "../文化点/文化点.html",
+        // 巩固练习: 当前目录
+        gonggu: "./巩固练习index.html.html",
+        // 字词练习: 当前目录
+        zici: "./字词练习index.html.html"
+    };
+    
+    // 板块数据
+    const modules = [
+        {
+            icon: "📖",
+            title: "生字词 · Vocabulario",
+            desc: "重点词汇、拼音与西语释义，轻松掌握核心词语",
+            btnText: "📘 学习生词 →",
+            url: ROUTES.shengzici,
+            isSingle: true
+        },
+        {
+            icon: "⚙️",
+            title: "语法点 · Gramática",
+            desc: "比较级、季节表达、形容词用法讲解视频",
+            btnText: "🎥 观看语法讲解 →",
+            url: ROUTES.yufadian,
+            isSingle: true
+        },
+        {
+            icon: "🌎",
+            title: "文化点 · Cultura",
+            desc: "拉美与中国季节习俗、银杏与茶文化趣谈",
+            btnText: "🏵️ 探索文化 →",
+            url: ROUTES.wenhuadian,
+            isSingle: true
+        },
+        {
+            icon: "✏️📝",
+            title: "课后练习 · Ejercicios",
+            desc: "巩固练习 + 字词练习，检测学习成果",
+            isSingle: false,
+            doubleLinks: [
+                { text: "📌 巩固练习", url: ROUTES.gonggu },
+                { text: "🔤 字词练习", url: ROUTES.zici }
+            ]
+        }
+    ];
+    
+    // 渲染卡片
+    function renderModules() {
+        const container = document.getElementById("modulosGrid");
+        if (!container) {
+            console.error("未找到网格容器");
+            return;
+        }
+        container.innerHTML = "";
+        
+        modules.forEach(mod => {
+            const card = document.createElement("div");
+            card.className = "card";
+            
+            const iconSpan = document.createElement("div");
+            iconSpan.className = "card-icon";
+            iconSpan.textContent = mod.icon;
+            card.appendChild(iconSpan);
+            
+            const titleH = document.createElement("div");
+            titleH.className = "card-title";
+            titleH.textContent = mod.title;
+            card.appendChild(titleH);
+            
+            const descP = document.createElement("div");
+            descP.className = "card-desc";
+            descP.textContent = mod.desc;
+            card.appendChild(descP);
+            
+            if (mod.isSingle) {
+                const link = document.createElement("a");
+                link.className = "link-btn";
+                link.href = mod.url;
+                link.target = "_blank";
+                link.rel = "noopener noreferrer";
+                link.innerHTML = mod.btnText;
+                card.appendChild(link);
+            } else if (mod.doubleLinks) {
+                const btnGroup = document.createElement("div");
+                btnGroup.className = "double-buttons";
+                mod.doubleLinks.forEach(linkInfo => {
+                    const exLink = document.createElement("a");
+                    exLink.className = "ex-link";
+                    exLink.href = linkInfo.url;
+                    exLink.target = "_blank";
+                    exLink.rel = "noopener noreferrer";
+                    exLink.textContent = linkInfo.text;
+                    btnGroup.appendChild(exLink);
+                });
+                card.appendChild(btnGroup);
+            }
+            container.appendChild(card);
+        });
+    }
+    
+    // 控制台输出当前配置
+    console.log("========================================");
+    console.log("🔧 当前学习平台相对路径配置:");
+    console.log("生字词:", ROUTES.shengzici);
+    console.log("语法点:", ROUTES.yufadian);
+    console.log("文化点:", ROUTES.wenhuadian);
+    console.log("巩固练习:", ROUTES.gonggu);
+    console.log("字词练习:", ROUTES.zici);
+    console.log("========================================");
+    
+    // 视频加载错误处理
+    const videoElement = document.getElementById('lessonVideo');
+    const videoWrapper = document.getElementById('videoWrapper');
+    
+    if (videoElement) {
+        videoElement.addEventListener('error', function(e) {
+            console.warn("⚠️ 视频加载失败");
+            if (videoWrapper && !videoWrapper.querySelector('.video-error-note')) {
+                const errorDiv = document.createElement('div');
+                errorDiv.className = 'video-error-note';
+                errorDiv.innerHTML = '⚠️ 视频加载失败，请检查视频文件路径';
+                videoWrapper.appendChild(errorDiv);
+            }
+        });
+        
+        videoElement.addEventListener('canplay', function() {
+            const existingError = videoWrapper.querySelector('.video-error-note');
+            if (existingError) existingError.remove();
+        });
+    }
+    
+    // 渲染页面
+    renderModules();
+</script>
+</body>
+</html>

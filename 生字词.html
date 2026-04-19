@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>🍂 四季汉语小教室 · HSK3级 拉丁美洲学生专用</title>
+    <!-- 可爱字体 & 卡通风格 -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&family=Fredoka+One&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 免费图标库 (喇叭) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #fef9e6 0%, #ffe0c0 100%);
+            font-family: 'Quicksand', 'Segoe UI', sans-serif;
+            padding: 2rem 1.5rem;
+            color: #4a2e1f;
+        }
+
+        .main-panel {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: rgba(255, 252, 240, 0.92);
+            border-radius: 70px;
+            box-shadow: 0 25px 40px rgba(0, 0, 0, 0.12), 0 5px 12px rgba(0, 0, 0, 0.05);
+            padding: 2rem 2rem 3rem;
+            backdrop-filter: blur(1px);
+            border: 1px solid #ffd9ae;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 1.8rem;
+        }
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            background: linear-gradient(120deg, #f7a35c, #ffd966);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            text-shadow: 4px 4px 0 #fff1cf;
+            letter-spacing: -0.5px;
+        }
+        .badge-hsk {
+            background-color: #ffb882;
+            display: inline-block;
+            padding: 0.3rem 1.4rem;
+            border-radius: 60px;
+            font-weight: 700;
+            color: #592c12;
+            font-size: 1rem;
+            margin-top: 10px;
+            box-shadow: inset 0 -1px 0 #ffd5a4, 0 3px 6px rgba(0,0,0,0.05);
+        }
+        .subhead {
+            font-size: 1.15rem;
+            background: #fff1e0;
+            border-radius: 100px;
+            padding: 0.5rem 1.6rem;
+            display: inline-block;
+            margin-top: 0.8rem;
+            font-weight: 600;
+            color: #b3622e;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 800;
+            background: #ffe0bc;
+            display: inline-block;
+            padding: 0.2rem 1.8rem;
+            border-radius: 50px;
+            margin: 1.5rem 0 1.2rem 0;
+            color: #794a24;
+            letter-spacing: -0.3px;
+            box-shadow: 0 4px 0 #cc9a66;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+            gap: 1.8rem;
+            margin-bottom: 2rem;
+        }
+
+        .word-card {
+            background: #fffffffb;
+            border-radius: 48px;
+            padding: 1.3rem 1.3rem 1.8rem 1.3rem;
+            transition: all 0.25s ease;
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.04), 0 1px 4px rgba(0, 0, 0, 0.08);
+            border: 1px solid #ffe2c1;
+            position: relative;
+        }
+        .word-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 28px -12px rgba(247, 163, 92, 0.35);
+            border-color: #ffcd9a;
+            background: #fffdf8;
+        }
+
+        .chinese-big {
+            font-size: 3.2rem;
+            font-weight: 800;
+            font-family: 'Segoe UI', 'Noto Sans CJK SC', 'PingFang SC', '微软雅黑', sans-serif;
+            background: #fff6ea;
+            display: inline-block;
+            padding: 0.2rem 1rem;
+            border-radius: 38px;
+            margin-bottom: 0.7rem;
+            color: #cc6b2c;
+            border: 2px dotted #ffc58a;
+        }
+
+        .pinyin {
+            font-size: 1.15rem;
+            font-weight: 700;
+            background: #fcead9;
+            display: inline-block;
+            padding: 0.2rem 1rem;
+            border-radius: 30px;
+            margin: 0.3rem 0;
+            color: #9b5a2c;
+        }
+
+        .traduccion {
+            font-size: 1rem;
+            font-weight: 600;
+            background: #e0f2e9;
+            color: #3a6b4e;
+            display: inline-block;
+            padding: 0.25rem 1rem;
+            border-radius: 30px;
+            margin: 0.3rem 0;
+        }
+
+        .ejemplo-box {
+            background: #fef3e8;
+            padding: 0.7rem 0.9rem;
+            border-radius: 28px;
+            margin: 1rem 0;
+            border-left: 6px solid #ffa559;
+        }
+        .ejemplo-ch {
+            font-weight: 600;
+            color: #bb5e24;
+            font-size: 0.9rem;
+        }
+        .ejemplo-es {
+            font-size: 0.8rem;
+            color: #7f5a3c;
+            margin-top: 6px;
+            font-style: italic;
+        }
+
+        .stroke-area {
+            background: #fbf0e2;
+            border-radius: 36px;
+            padding: 0.7rem;
+            text-align: center;
+            margin-top: 0.7rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .stroke-gif-img {
+            max-width: 110px;
+            height: auto;
+            background: white;
+            border-radius: 24px;
+            padding: 6px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            object-fit: contain;
+        }
+        .stroke-label {
+            font-size: 0.7rem;
+            font-weight: 700;
+            margin-top: 6px;
+            color: #b46f3a;
+        }
+
+        .audio-btn {
+            position: absolute;
+            bottom: 1rem;
+            right: 1.2rem;
+            background: #ffdec2;
+            border: none;
+            border-radius: 50%;
+            width: 44px;
+            height: 44px;
+            font-size: 1.4rem;
+            cursor: pointer;
+            color: #cd6f30;
+            transition: 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .audio-btn:hover {
+            background: #ffc48f;
+            transform: scale(1.07);
+            color: #9e4516;
+        }
+
+        .footer-credit {
+            text-align: center;
+            margin-top: 2.8rem;
+            font-size: 0.8rem;
+            border-top: 2px dashed #ffcf9a;
+            padding-top: 1.6rem;
+            color: #b27141;
+        }
+
+        @media (max-width: 700px) {
+            .main-panel {
+                padding: 1.2rem;
+            }
+            .chinese-big {
+                font-size: 2.5rem;
+            }
+            .card-grid {
+                grid-template-columns: 1fr;
+            }
+            .section-title {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="main-panel">
+    <div class="hero">
+        <h1>🌸🍂 四季汉语小教室 🍉❄️</h1>
+        <div class="badge-hsk">📘 HSK 3.0 · 拉丁美洲学生专用 ·  Español</div>
+        <div class="subhead">🎧 点击喇叭听发音 | ✍️ 生字含本地笔顺动图 | 📖 实用例句+西语翻译</div>
+    </div>
+
+    <!-- 课文对话部分已删除 -->
+
+    <!-- 第一部分：单个字词（带笔顺动图） -->
+    <div>
+        <div class="section-title">✨ 1. 生字 · Palabras clave (单个字词) ✨</div>
+        <div class="card-grid" id="singleWordsContainer"></div>
+    </div>
+
+    <!-- 第二部分：重点词语（无笔顺） -->
+    <div>
+        <div class="section-title">📦 2. 重点词语 · Frases y vocabulario 📦</div>
+        <div class="card-grid" id="phrasesContainer"></div>
+    </div>
+    <div class="footer-credit">
+        🌟 根据最新HSK3级大纲（3.0版）精选 | 单字卡片使用本地笔顺动图（请将gif文件放入「笔画」文件夹） | 词语卡片提供拼音、翻译、例句和读音（无笔顺）
+    </div>
+</div>
+
+<script>
+    // ==========================================================
+    // 使用相对路径：笔画动图存放在与网页同级的「笔画」文件夹内
+    // 您的路径：E:\现代教育技术\拉丁美洲网页\笔画\xxx.gif
+    // 相对路径写法： "笔画/季.gif"
+    // 使用时请确保 index.html 与「笔画」文件夹在同一目录下
+    // ==========================================================
+    
+    // ----- 单个生字 (依据课文和HSK3.0核心单字，使用您提供的本地笔画动图) -----
+    const singleWordsList = [
+        { word: "季", pinyin: "jì", traduccion: "Estación", ejemplo: "一年有四个季节。", ejemploTrans: "Hay cuatro estaciones en un año.", strokeGifPath: "笔画/季.gif" },
+        { word: "凉", pinyin: "liáng", traduccion: "Fresco / frío (agradable)", ejemplo: "秋天很凉快。", ejemploTrans: "El otoño es fresco y agradable.", strokeGifPath: "笔画/凉.gif" },
+        { word: "银", pinyin: "yín", traduccion: "Plata / plateado", ejemplo: "银杏叶是金黄色的。", ejemploTrans: "Las hojas de Ginkgo son de color amarillo dorado.", strokeGifPath: "笔画/银.gif" },
+        { word: "杏", pinyin: "xìng", traduccion: "Albaricoque", ejemplo: "银杏树很漂亮。", ejemploTrans: "El árbol de Ginkgo es muy bonito.", strokeGifPath: "笔画/杏.gif" },
+        { word: "赏", pinyin: "shǎng", traduccion: "Admirar / disfrutar", ejemplo: "春天适合赏花。", ejemploTrans: "La primavera es ideal para admirar flores.", strokeGifPath: "笔画/赏.gif" },
+        { word: "吵", pinyin: "chǎo", traduccion: "Ruidoso / discutir", ejemplo: "公园里太吵闹了。", ejemploTrans: "El parque es demasiado ruidoso.", strokeGifPath: "笔画/吵.gif" },
+        { word: "闹", pinyin: "nào", traduccion: "Alboroto / bullicioso", ejemplo: "街上很热闹。", ejemploTrans: "La calle está muy animada.", strokeGifPath: "笔画/闹.gif" },
+        { word: "锅", pinyin: "guō", traduccion: "Olla / cacerola", ejemplo: "我们吃火锅。", ejemploTrans: "Comemos hot pot.", strokeGifPath: "笔画/锅.gif" },
+        { word: "暖", pinyin: "nuǎn", traduccion: "Cálido / calentito", ejemplo: "房间很暖和。", ejemploTrans: "La habitación está calentita.", strokeGifPath: "笔画/暖.gif" },
+        { word: "夜", pinyin: "yè", traduccion: "Noche", ejemplo: "晚上逛夜市。", ejemploTrans: "Por la noche voy al mercado nocturno.", strokeGifPath: "笔画/夜.gif" },
+        { word: "市", pinyin: "shì", traduccion: "Mercado / ciudad", ejemplo: "夜市有很多小吃。", ejemploTrans: "El mercado nocturno tiene muchas comidas.", strokeGifPath: "笔画/市.gif" }
+    ];
+
+    // ----- 重点词语 (HSK3级双字词 + 课文常用，无笔顺) -----
+    const phrasesList = [
+        { word: "春天", pinyin: "chūn tiān", traduccion: "Primavera", ejemplo: "春天花儿开了。", ejemploTrans: "En primavera florecen las flores." },
+        { word: "秋天", pinyin: "qiū tiān", traduccion: "Otoño", ejemplo: "秋天树叶变黄。", ejemploTrans: "En otoño las hojas se vuelven amarillas." },
+        { word: "夏天", pinyin: "xià tiān", traduccion: "Verano", ejemplo: "夏天可以游泳。", ejemploTrans: "En verano se puede nadar." },
+        { word: "冬天", pinyin: "dōng tiān", traduccion: "Invierno", ejemplo: "冬天很冷。", ejemploTrans: "El invierno es muy frío." },
+        { word: "凉快", pinyin: "liáng kuai", traduccion: "Fresco (clima agradable)", ejemplo: "秋天比夏天凉快。", ejemploTrans: "El otoño es más fresco que el verano." },
+        { word: "漂亮", pinyin: "piào liang", traduccion: "Bonito / lindo", ejemplo: "银杏叶特别漂亮。", ejemploTrans: "Las hojas de Ginkgo son especialmente bonitas." },
+        { word: "适合", pinyin: "shì hé", traduccion: "Ser adecuado / ideal para", ejemplo: "春天适合赏花。", ejemploTrans: "La primavera es ideal para admirar flores." },
+        { word: "吵闹", pinyin: "chǎo nào", traduccion: "Ruidoso / bullicioso", ejemplo: "街上太吵闹了。", ejemploTrans: "La calle es demasiado ruidosa." },
+        { word: "安静", pinyin: "ān jìng", traduccion: "Tranquilo / silencioso", ejemplo: "秋天比春天安静。", ejemploTrans: "El otoño es más tranquilo que la primavera." },
+        { word: "火锅", pinyin: "huǒ guō", traduccion: "Hot pot (olla de fuego)", ejemplo: "冬天大家一起吃火锅。", ejemploTrans: "En invierno comemos hot pot juntos." },
+        { word: "暖和", pinyin: "nuǎn huo", traduccion: "Cálido / abrigado", ejemplo: "吃火锅身体暖和。", ejemploTrans: "Comer hot pot calienta el cuerpo." },
+        { word: "西瓜", pinyin: "xī guā", traduccion: "Sandía", ejemplo: "夏天我喜欢吃西瓜。", ejemploTrans: "En verano me gusta comer sandía." },
+        { word: "夜市", pinyin: "yè shì", traduccion: "Mercado nocturno", ejemplo: "晚上去夜市很热闹。", ejemploTrans: "Ir al mercado nocturno por la noche es muy animado." },
+        { word: "热闹", pinyin: "rè nào", traduccion: "Animado / bullicioso", ejemplo: "夜市特别热闹。", ejemploTrans: "El mercado nocturno es especialmente animado." }
+    ];
+
+    // 语音合成 (标准普通话)
+    function speakChinese(wordText) {
+        if (!window.speechSynthesis) {
+            alert("您的浏览器不支持语音播放，推荐使用Chrome/Edge等现代浏览器。");
+            return;
+        }
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(wordText);
+        utterance.lang = "zh-CN";
+        utterance.rate = 0.85;
+        utterance.pitch = 1.0;
+        utterance.volume = 1;
+        window.speechSynthesis.speak(utterance);
+    }
+
+    // 生成单字卡片（含本地笔顺动图）
+    function createSingleCard(item) {
+        const displayWord = item.word;
+        const pinyinText = item.pinyin;
+        const traduccionText = item.traduccion;
+        const ejemploText = item.ejemplo;
+        const ejemploTransText = item.ejemploTrans;
+        const strokeGifUrl = item.strokeGifPath;
+        
+        // 图片加载失败时显示友好提示
+        const imgTag = `<img class="stroke-gif-img" src="${strokeGifUrl}" alt="笔顺动图: ${displayWord}" loading="lazy" onerror="this.onerror=null; this.src='https://placehold.co/110x110?text=✍️+${displayWord}+请检查文件夹';">`;
+        
+        return `
+            <div class="word-card">
+                <div class="chinese-big">${displayWord}</div>
+                <div class="pinyin"><i class="fas fa-microphone-alt" style="font-size:0.8rem; margin-right:6px;"></i> ${pinyinText}</div>
+                <div class="traduccion"><i class="fas fa-globe-americas"></i> ${traduccionText}</div>
+                <div class="ejemplo-box">
+                    <div class="ejemplo-ch">📖 例句: ${ejemploText}</div>
+                    <div class="ejemplo-es">🇪🇸 ${ejemploTransText}</div>
+                </div>
+                <div class="stroke-area">
+                    ${imgTag}
+                    <div class="stroke-label">✍️ 笔顺动图 (${displayWord})</div>
+                </div>
+                <button class="audio-btn" data-word="${displayWord.replace(/["']/g, '&quot;')}" title="点击播放读音">
+                    <i class="fas fa-volume-up"></i>
+                </button>
+            </div>
+        `;
+    }
+
+    // 生成词语卡片（无笔顺演示区域）
+    function createPhraseCard(item) {
+        const displayWord = item.word;
+        const pinyinText = item.pinyin;
+        const traduccionText = item.traduccion;
+        const ejemploText = item.ejemplo;
+        const ejemploTransText = item.ejemploTrans;
+        
+        return `
+            <div class="word-card">
+                <div class="chinese-big">${displayWord}</div>
+                <div class="pinyin"><i class="fas fa-microphone-alt" style="font-size:0.8rem; margin-right:6px;"></i> ${pinyinText}</div>
+                <div class="traduccion"><i class="fas fa-globe-americas"></i> ${traduccionText}</div>
+                <div class="ejemplo-box">
+                    <div class="ejemplo-ch">📖 例句: ${ejemploText}</div>
+                    <div class="ejemplo-es">🇪🇸 ${ejemploTransText}</div>
+                </div>
+                <!-- 词语卡片无笔顺动图区域（符合要求） -->
+                <button class="audio-btn" data-word="${displayWord.replace(/["']/g, '&quot;')}" title="点击播放读音">
+                    <i class="fas fa-volume-up"></i>
+                </button>
+            </div>
+        `;
+    }
+
+    // 渲染单字列表
+    function renderSingleWords() {
+        const container = document.getElementById("singleWordsContainer");
+        if (!container) return;
+        container.innerHTML = "";
+        singleWordsList.forEach(wordObj => {
+            const cardHtml = createSingleCard(wordObj);
+            container.insertAdjacentHTML("beforeend", cardHtml);
+        });
+        attachAudioEvents();
+    }
+
+    // 渲染词语列表
+    function renderPhrases() {
+        const container = document.getElementById("phrasesContainer");
+        if (!container) return;
+        container.innerHTML = "";
+        phrasesList.forEach(phraseObj => {
+            const cardHtml = createPhraseCard(phraseObj);
+            container.insertAdjacentHTML("beforeend", cardHtml);
+        });
+        attachAudioEvents();
+    }
+
+    // 绑定喇叭按钮事件
+    function attachAudioEvents() {
+        const allAudioBtns = document.querySelectorAll(".audio-btn");
+        allAudioBtns.forEach(btn => {
+            btn.removeEventListener("click", audioClickHandler);
+            btn.addEventListener("click", audioClickHandler);
+        });
+    }
+
+    function audioClickHandler(e) {
+        e.stopPropagation();
+        const btn = e.currentTarget;
+        const wordToRead = btn.getAttribute("data-word");
+        if (wordToRead) {
+            speakChinese(wordToRead);
+        } else {
+            speakChinese("汉语");
+        }
+    }
+
+    // 页面初始化
+    window.addEventListener("DOMContentLoaded", () => {
+        renderSingleWords();
+        renderPhrases();
+        // 提示文件夹结构
+        console.log("提示：笔画动图使用相对路径 '笔画/xxx.gif'，请确保 index.html 所在目录下有一个名为「笔画」的文件夹，里面包含所有 .gif 文件。");
+        window.addEventListener("beforeunload", () => {
+            if (window.speechSynthesis) {
+                window.speechSynthesis.cancel();
+            }
+        });
+    });
+</script>
+</body>
+</html>
